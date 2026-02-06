@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{492A42A0-1EB5-4F60-B728-A53215887DD6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>capadePresentacion</RootNamespace>
+    <AssemblyName>capadePresentacion</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="FontAwesome.Sharp, Version=6.6.0.0, Culture=neutral, PublicKeyToken=d16d1e4e568ec10f, processorArchitecture=MSIL">
+      <HintPath>..\packages\FontAwesome.Sharp.6.6.0\lib\net472\FontAwesome.Sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Controles\UcAlbumes.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcAlbumes.Designer.cs">
+      <DependentUpon>UcAlbumes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcEstudianteCandidata.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcEstudianteCandidata.Designer.cs">
+      <DependentUpon>UcEstudianteCandidata.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcEstudianteComentarFoto.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcEstudianteComentarFoto.Designer.cs">
+      <DependentUpon>UcEstudianteComentarFoto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcEstudiantePerfilCandidata.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcEstudiantePerfilCandidata.Designer.cs">
+      <DependentUpon>UcEstudiantePerfilCandidata.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcEstudianteVotarFotogenia.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcEstudianteVotarFotogenia.Designer.cs">
+      <DependentUpon>UcEstudianteVotarFotogenia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcEstudianteVotarReina.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcEstudianteVotarReina.Designer.cs">
+      <DependentUpon>UcEstudianteVotarReina.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcFormularioCandidata1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcFormularioCandidata1.Designer.cs">
+      <DependentUpon>UcFormularioCandidata1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcGaleriaC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcGaleriaC.Designer.cs">
+      <DependentUpon>UcGaleriaC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcGaleriaVirtual.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcGaleriaVirtual.Designer.cs">
+      <DependentUpon>UcGaleriaVirtual.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcHome.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcHome.Designer.cs">
+      <DependentUpon>UcHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcListadoCandidatas.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcListadoCandidatas.Designer.cs">
+      <DependentUpon>UcListadoCandidatas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcOpcionesCandidata.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcOpcionesCandidata.Designer.cs">
+      <DependentUpon>UcOpcionesCandidata.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcResultados.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcResultados.Designer.cs">
+      <DependentUpon>UcResultados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcTarjetaAlbumes.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcTarjetaAlbumes.Designer.cs">
+      <DependentUpon>UcTarjetaAlbumes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controles\UcTarjetasListadoCandidatas.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\UcTarjetasListadoCandidatas.Designer.cs">
+      <DependentUpon>UcTarjetasListadoCandidatas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmCrearAlbum.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmCrearAlbum.Designer.cs">
+      <DependentUpon>FrmCrearAlbum.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmModuloAdministrador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmModuloAdministrador.Designer.cs">
+      <DependentUpon>FrmModuloAdministrador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLogin.Designer.cs">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmModuloEstudiante.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmModuloEstudiante.Designer.cs">
+      <DependentUpon>FrmModuloEstudiante.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmRegistroUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmRegistroUsuario.Designer.cs">
+      <DependentUpon>FrmRegistroUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSubirFoto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSubirFoto.Designer.cs">
+      <DependentUpon>FrmSubirFoto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Controles\UcAlbumes.resx">
+      <DependentUpon>UcAlbumes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcEstudianteCandidata.resx">
+      <DependentUpon>UcEstudianteCandidata.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcEstudianteComentarFoto.resx">
+      <DependentUpon>UcEstudianteComentarFoto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcEstudiantePerfilCandidata.resx">
+      <DependentUpon>UcEstudiantePerfilCandidata.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcEstudianteVotarFotogenia.resx">
+      <DependentUpon>UcEstudianteVotarFotogenia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcEstudianteVotarReina.resx">
+      <DependentUpon>UcEstudianteVotarReina.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcFormularioCandidata1.resx">
+      <DependentUpon>UcFormularioCandidata1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcGaleriaC.resx">
+      <DependentUpon>UcGaleriaC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcGaleriaVirtual.resx">
+      <DependentUpon>UcGaleriaVirtual.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcHome.resx">
+      <DependentUpon>UcHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcListadoCandidatas.resx">
+      <DependentUpon>UcListadoCandidatas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcOpcionesCandidata.resx">
+      <DependentUpon>UcOpcionesCandidata.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcResultados.resx">
+      <DependentUpon>UcResultados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcTarjetaAlbumes.resx">
+      <DependentUpon>UcTarjetaAlbumes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles\UcTarjetasListadoCandidatas.resx">
+      <DependentUpon>UcTarjetasListadoCandidatas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmCrearAlbum.resx">
+      <DependentUpon>FrmCrearAlbum.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmModuloAdministrador.resx">
+      <DependentUpon>FrmModuloAdministrador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLogin.resx">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmModuloEstudiante.resx">
+      <DependentUpon>FrmModuloEstudiante.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmRegistroUsuario.resx">
+      <DependentUpon>FrmRegistroUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSubirFoto.resx">
+      <DependentUpon>FrmSubirFoto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CapadeEntidades\CapadeEntidades.csproj">
+      <Project>{ba8f9e8f-3f32-4d2f-93c0-78c30f840ef2}</Project>
+      <Name>CapadeEntidades</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CapadeNegocios\CapadeNegocios.csproj">
+      <Project>{acfb3d6c-61a0-43fa-ac32-45713519f87c}</Project>
+      <Name>CapadeNegocios</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logoUG.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wp10451185.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

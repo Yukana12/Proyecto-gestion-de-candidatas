@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CapadeDatos/CapadeDatos.csproj" Id="712d913d-14f3-4b02-96d0-c03934954717" />
+  <Project Path="CapadeEntidades/CapadeEntidades.csproj" Id="ba8f9e8f-3f32-4d2f-93c0-78c30f840ef2" />
+  <Project Path="CapadeNegocios/CapadeNegocios.csproj" Id="acfb3d6c-61a0-43fa-ac32-45713519f87c" />
+  <Project Path="capadePresentacion/capadePresentacion.csproj" Id="492a42a0-1eb5-4f60-b728-a53215887dd6" />
+</Solution>
